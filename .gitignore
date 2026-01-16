@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs (very important)
+logs/raw/
+logs/parsed/
+*.log
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
